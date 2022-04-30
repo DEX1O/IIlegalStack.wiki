@@ -6,15 +6,15 @@ Illegal Stack offers the following features and protections:
 3. In Game Notifications - Send a notification to your staff|players whenever an exploit is detected.
 4. Configure / Translate almost every message sent by IllegalStack in messages.yml
 5. Item Scan Delay - Adjust the delay between item scans (warning increasing this value too much may allow items to be missed in player inventories!)
-* **1.16 ONLY Protections **
+# **1.16 ONLY Protections **
 Prevents the piglin dupe
 Piglin Dupe Exploit.
 Prevents crashing the server using a downward facing dispenser + flint and steel
 Prevent Shulker Crash w/ flint.
-* **1.15 ONLY Protections **
+# **1.15 ONLY Protections **
 Prevents the tripwire dupe
 Tripwire Dupe Exploit.
-* **1.15 / 1.14 Protections **
+# **1.15 / 1.14 Protections **
 Prevents villager trade exploits
 Workstation replacement exploit.
 zombie villager cure exploit.
@@ -22,15 +22,15 @@ broken restock timer exploit.
 Prevents Entity Related Lag Exploits
 Vibrating Block Exploit.
 Projectiles & Water Exploit.
-* 1.14 Protections:
+# 1.14 Protections:
 Prevents the Silk Touch Book Exploit
 Prevents the food dupe
-* 1.13 Protections:
+# 1.13 Protections:
 Prevents villager swim exploit.
 Excessive firework exploit.
-* 1.13+ Protections:
+# 1.13+ Protections:
 Prevents players from mass farming records with a single block of TNT and a skeleton.
-* 1.12 Protections:
+# 1.12 Protections:
 Prevents the recipe book dupe.
 Prevents the item frame / piston dupe.
 Prevents players from using a dispenser to place a shulker above the max build height, crashing the server.
@@ -65,7 +65,7 @@ Prevents minecarts from being able to mount boats, typically only possible with 
 Prevents players from using a dupe involving lava and a hopper/hopper minecart.
 Prevent players from using beds in the end/nether as cheap explosives for PVP and destroying blocks.
 Prevents an exploit using tnt, a skeleton and a pit full of creepers, used to mass farm records all at once.
-* **Multi Version Protections: **
+# **Multi Version Protections: **
 (may not be active in ALL server versions but not specific to a single version)
 
 Prevent's players from being able to destroy bedrock.
@@ -80,7 +80,7 @@ Prevents the rapid item swap lag exploit.
 Prevents ArmorStand/Piston Lag machines
 Prevents End Crystal / Piston Lag machines
 Prevents players from crashing the server with an end gateway and vehicles such as a boat.
-* **User Requested / Less Common Protections: **
+# **User Requested / Less Common Protections: **
 **(Most of the following are not needed for most users of this plugin, they are very special case use.) Please don't turn these on just because they're off, again it is quite rare you will ever need to turn them on. **
 
 Ability to remove items from players/inventories based on their name.
