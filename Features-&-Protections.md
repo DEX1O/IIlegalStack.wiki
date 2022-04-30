@@ -10,18 +10,18 @@ Illegal Stack offers the following features and protections:
 1. Prevents the piglin dupe
 	* Piglin Dupe Exploit.
 2. Prevents crashing the server using a downward facing dispenser + flint and steel
-	Prevent Shulker Crash w/ flint.
+	* Prevent Shulker Crash w/ flint.
 # **1.15 ONLY Protections **
 1. Prevents the tripwire dupe
-	Tripwire Dupe Exploit.
+	* Tripwire Dupe Exploit.
 # **1.15 / 1.14 Protections **
 1. Prevents villager trade exploits
-	Workstation replacement exploit.
-	zombie villager cure exploit.
-	broken restock timer exploit.
+	* Workstation replacement exploit.
+	* zombie villager cure exploit.
+	* broken restock timer exploit.
 2. Prevents Entity Related Lag Exploits
-	Vibrating Block Exploit.
-	Projectiles & Water Exploit.
+	* Vibrating Block Exploit.
+	* Projectiles & Water Exploit.
 # 1.14 Protections:
 1. Prevents the Silk Touch Book Exploit
 2. Prevents the food dupe
@@ -35,23 +35,23 @@ Illegal Stack offers the following features and protections:
 2. Prevents the item frame / piston dupe.
 3. Prevents players from using a dispenser to place a shulker above the max build height, crashing the server.
 4. Protections affecting ALL versions of spigot/minecraft:
-	End and Nether portal duping methods.
-	Oversized Chunk Saving exploit with signs and books.
-	Prevents pistons from being able to glitch minecarts inside solid blocks.
-	Fixes items with non vanilla enchantment levels, bad attribute modifiers and more.
+	* End and Nether portal duping methods.
+	* Oversized Chunk Saving exploit with signs and books.
+	* Prevents pistons from being able to glitch minecarts inside solid blocks.
+	* Fixes items with non vanilla enchantment levels, bad attribute modifiers and more.
 	(Supports several major 3rd party plugins that break this rule.)
-	MCMMO
-	Slimefun
-	EpicRename
+	* MCMMO
+	* Slimefun
+	* EpicRename
 5. Removes or Fixes items with an amount that is larger than the vanilla stack size.
-	allows for users with a permission to bypass this check.
-	allows admins to bypass this check.
-	option to blacklist or whitelist items.
-	Allows the removal of specific item types from players/inventories (eg bedrock)
-	destroys overstacked items found in hoppers.
+	* allows for users with a permission to bypass this check.
+	* allows admins to bypass this check.
+	* option to blacklist or whitelist items.
+	* Allows the removal of specific item types from players/inventories (eg bedrock)
+	* destroys overstacked items found in hoppers.
 6. Block Players above the nether.
-	allows for custom nether ceiling heights
-	option to kill players who fly under the bedrock floor as well
+	* allows for custom nether ceiling heights
+	* option to kill players who fly under the bedrock floor as well
 7. Prevents auto clicker fishing and detects fishing mods.
 8. Prevents tnt dupers requiring indrect block power.
 9. Prevents hopper + dropper/dispenser dupes.
