@@ -6,7 +6,8 @@
 /Istack reload -_Reloads the config.yml file (only ever needed if you edit config.yml with a text editor)_
 # Permissions
 **All permissions for this plugin default to OP, to give your lower staff access to them grant them permissions from the list below.**
-` illegalstack.admin:
+```yml
+ illegalstack.admin:
     description: Allows users to use the /istack protections command
     default: op
   illegalstack.help:
@@ -24,4 +25,5 @@
     default: op
   illegalstack.removeitemsoftypebypass:
     description: Allows users with this perm to bypass the RemoveItemsOfType check.
-    default: false`
+    default: false
+```
